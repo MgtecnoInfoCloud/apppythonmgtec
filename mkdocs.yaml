@@ -1,0 +1,12 @@
+site_name: 'apppythonmgtec'
+site_description: 'Main documentation for the apppythonmgtec'
+repo_url: https://github.com/MgtecnoInfoCloud/apppythonmgtec
+edit_uri: edit/main/docs
+
+plugins:
+  - techdocs-core
+
+# For sidebar navigation on https://backstage.io/, see `microsite/sidebars.js`
+nav:
+  - Overview:
+      - Getting Started?: 'docs/index.md'
