@@ -2,4 +2,4 @@ replicaCount: 1
 image:
   repository: mgsantos89/apppythonmgtec
   pullPolicy: IfNotPresent
-  tag: apppythonmgtec-dev-latest
+  tag: d645b56
